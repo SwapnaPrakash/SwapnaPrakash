@@ -27,21 +27,30 @@ I'm an Android developer with **9 years of experience** building and maintaining
 | Testing | JUnit, MockK, Turbine, unit testing, TDD |
 | Tools | Android Studio, Git, GitHub, Gradle, Postman, Jira |
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### Food Ordering App
-A food-ordering application project inspired by popular food delivery apps, built to practise modern Android development and scalable application architecture.
+### 🍔 FoodApp — Zomato Clone
+A production-style food ordering Android app with phone OTP authentication, restaurant and menu browsing, debounced search, cart and checkout, and offline-first data handling.
 
-**Tech:** Kotlin, Jetpack Compose, Material 3, MVVM, Clean Architecture, Hilt, Retrofit, Room, Coroutines, and Flow.
+**Tech:** Kotlin, Jetpack Compose, MVVM, Clean Architecture, Hilt, Coroutines, Flow, Retrofit, Room, Firebase Phone Auth, Kotest, MockK, and Turbine.
 
-**Focus areas:** UI development, app architecture, state management, networking, local persistence, and testing.
+**Highlights:** Layered architecture, reactive UI with StateFlow, Room + network data flow, and 145+ passing tests (as documented in the project).
 
-[View project on GitHub](https://github.com/SwapnaPrakash/FoodOrderingApps)
+[View FoodApp repository](https://github.com/SwapnaPrakash/FoodOrderingApps)
 
-### Android & Kotlin Practice
-A collection of Android, Kotlin, architecture, and learning projects.
+### 📰 NewsApp — MVVM Architecture
+A news application demonstrating modern Android UI, offline caching, pagination, instant search, and background news fetching.
 
-[Explore my repositories](https://github.com/SwapnaPrakash?tab=repositories)
+**Tech:** Kotlin, Jetpack Compose, MVVM, Dagger Hilt, Retrofit, Room, Coroutines, Flow, Paging, WorkManager, and testing tools.
+
+**Highlights:** Search with debounce and flatMapLatest, offline news, country/source selection, and multiple UI/DI implementation branches.
+
+[View NewsApp repository](https://github.com/SwapnaPrakash/NewsApp-MVVM-Architecture)
+
+### 📚 More Android Projects
+Explore my Android, Kotlin, architecture, and CI/CD repositories.
+
+[Browse all repositories](https://github.com/SwapnaPrakash?tab=repositories)
 
 ---
 
@@ -60,6 +69,7 @@ I'm expanding my Android experience into **AI-assisted and agentic application d
 I'm interested in connecting with Android developers, engineering teams, and people building useful products.
 
 - **GitHub:** [@SwapnaPrakash](https://github.com/SwapnaPrakash)
+- **LinkedIn:** [Swapna Prakash](https://www.linkedin.com/in/swapna-prakash-3170b380/)
 
 ---
 
