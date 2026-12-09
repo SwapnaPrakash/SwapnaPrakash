@@ -9,7 +9,7 @@ I'm an Android developer with **9 years of experience** building and maintaining
 - 🧩 **UI:** Jetpack Compose, Material 3, XML
 - 🏗️ **Architecture:** MVVM, Clean Architecture, Repository pattern
 - 🌱 **Currently exploring:** Generative AI, AI agents, and AI-powered mobile applications
-- 🤝 **Open to:** Android development opportunities and interesting collaborations
+- 🤝 **Open to Senior / Lead Android roles, Bengaluru or remote:** Android development opportunities and interesting collaborations
 
 ---
 
