@@ -1,6 +1,6 @@
 # Hi, I'm Swapna Prakash 👋
 
-### Senior Android Developer | Kotlin | Jetpack Compose | Android Architecture
+### Senior Android Developer | Kotlin | Jetpack Compose | Exploring Flutter & Agentic AI
 
 I'm an Android developer with **9 years of experience** building and maintaining Android applications. I enjoy creating clean, reliable, and user-friendly mobile experiences, with a strong focus on Kotlin, modern Android development, and maintainable architecture.
 
@@ -8,7 +8,8 @@ I'm an Android developer with **9 years of experience** building and maintaining
 - 💻 **Primary languages:** Kotlin and Java
 - 🧩 **UI:** Jetpack Compose, Material 3, XML
 - 🏗️ **Architecture:** MVVM, Clean Architecture, Repository pattern
-- 🌱 **Currently exploring:** Generative AI, AI agents, and AI-powered mobile applications
+- 📱 **Expanding into cross-platform development:** Flutter and Dart (beginner; currently learning)
+- 🤖 **Currently learning:** Generative AI, AI agents, and agentic workflows for mobile applications
 - 🤝 **Open to Senior / Lead Android roles, Bengaluru or remote:** Android development opportunities and interesting collaborations
 
 ---
@@ -17,7 +18,8 @@ I'm an Android developer with **9 years of experience** building and maintaining
 
 | Area | Technologies |
 |---|---|
-| Languages | Kotlin, Java |
+| Languages | Kotlin, Java; Dart (beginner / learning) |
+| Cross-platform | Flutter (beginner / learning) |
 | Android UI | Jetpack Compose, Material 3, XML |
 | Architecture | MVVM, Clean Architecture, Repository pattern, SOLID |
 | Async & State | Kotlin Coroutines, Flow, StateFlow, SharedFlow |
@@ -54,13 +56,20 @@ Explore my Android, Kotlin, architecture, and CI/CD repositories.
 
 ---
 
-## 🧠 What I'm Learning
+## 🌱 Currently Learning: Flutter & Agentic AI
 
-I'm expanding my Android experience into **AI-assisted and agentic application development**, including:
+I'm building on my native Android experience while exploring cross-platform development and AI-powered mobile applications. These are active learning areas, not yet claims of professional project experience.
 
-- Generative AI and Large Language Models (LLMs)
-- AI agents and agentic workflows
-- Integrating AI capabilities into mobile applications
+**Flutter (Beginner)**
+- Learning Dart fundamentals and Flutter development.
+- Exploring cross-platform UI development and app structure.
+
+**Generative AI & Agentic AI (Learning)**
+- Learning the fundamentals of Large Language Models (LLMs).
+- Exploring AI agents, agentic workflows, and tool use.
+- Studying how AI capabilities can be integrated into mobile applications.
+
+My goal is to combine my Android engineering experience with cross-platform development and practical AI skills.
 
 ---
 
